@@ -25,7 +25,7 @@ npm install
 
 `package.json` の `scripts.dev` に記載されている以下の URL を、LocalWP のサイトドメインに合わせて変更してください。
 
-```json
+```
 --proxy 'http://morisita.local/'
 ```
 
